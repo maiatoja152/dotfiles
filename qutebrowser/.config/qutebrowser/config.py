@@ -55,10 +55,21 @@ c.content.blocking.enabled = True
 c.hints.chars = "ciaehtns"
 c.tabs.select_on_remove = "prev"
 c.tabs.width = 200
-default_page =  "qute://help"
+default_page = "qute://help"
 c.url.default_page = default_page
 c.url.start_pages = default_page
-c.url.searchengines = { "DEFAULT": "https://www.google.com/search?q={}" }
+
+c.url.searchengines = { 
+    "DEFAULT": "https://www.google.com/search?q={}",
+    "nix-package": "https://search.nixos.org/packages?query={}",
+    "nix-option": "https://search.nixos.org/options?query={}",
+    "wikipedia": "https://en.wikipedia.org/w/index.php?search={}",
+    "github": "https://github.com/search?q={}&type=repositories",
+    "youtube": "https://www.youtube.com/results?search_query={}",
+}
+c.completion.open_categories = [
+    "searchengines", "quickmarks", "bookmarks", "history",
+]
 
 config.unbind("M", mode="normal")
 config.unbind("m", mode="normal")
