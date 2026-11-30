@@ -1,0 +1,10 @@
+/* Watch next sidebar */
+#related.ytd-watch-flexy { display: none; }
+
+/* Watch next panel over the that has just finished */
+.ytp-fullscreen-grid { display: none; }
+
+/* Home page videos */
+#contents.ytd-rich-grid-renderer { display: none } 
+
+ytd-shorts { display: none }

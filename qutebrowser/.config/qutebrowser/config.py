@@ -1,6 +1,7 @@
 import os
 from urllib.request import urlopen
 import subprocess
+from pathlib import Path
 
 
 config.load_autoconfig(False)
@@ -69,6 +70,11 @@ c.url.searchengines = {
 }
 c.completion.open_categories = [
     "searchengines", "quickmarks", "bookmarks", "history",
+]
+
+stylesheets_dir = config.configdir / "user_stylesheets"
+c.content.user_stylesheets = [
+    str(p.resolve()) for p in Path(stylesheets_dir).iterdir()
 ]
 
 config.unbind("M", mode="normal")
