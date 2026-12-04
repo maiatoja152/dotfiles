@@ -50,6 +50,8 @@ else:
 c.auto_save.session = True
 c.editor.command = ["kitty", "nvim", "{file}"]
 c.tabs.position = "left"
+c.tabs.show = "switching"
+c.tabs.show_switching_delay = 1000
 c.tabs.last_close = "default-page"
 c.content.blocking.enabled = True
 # For Enthium keyboard layout
