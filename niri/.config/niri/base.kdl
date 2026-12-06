@@ -348,6 +348,7 @@ window-rule {
 
 cursor {
     xcursor-theme "Vimix-cursors"
+    hide-after-inactive-ms 1000
 }
 
 binds {
