@@ -108,3 +108,5 @@ config.unbind("<Ctrl-n>", mode="command")
 config.bind("<Ctrl-n>", "completion-item-focus next", mode="command")
 
 config.bind("<Ctrl-Escape>", "fake-key <Escape>", mode="insert")
+
+config.bind("ya", ':yank inline "<a href="{url:yank}">{title}</a>"')
