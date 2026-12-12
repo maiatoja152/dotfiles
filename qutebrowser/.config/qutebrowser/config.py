@@ -48,7 +48,9 @@ else:
     enable_catppuccin_theme("latte")
 
 c.auto_save.session = True
-c.editor.command = ["kitty", "nvim", "{file}"]
+
+terminal = os.environ["TERMINAL"]
+c.editor.command = [terminal, "nvim", "{file}"]
 c.tabs.position = "left"
 c.tabs.show = "switching"
 c.tabs.show_switching_delay = 1000
@@ -80,7 +82,7 @@ c.content.user_stylesheets = [
 ]
 
 c.fileselect.handler = "external"
-yazi_command = ["kitty", "yazi", "--chooser-file", "{}"]
+yazi_command = [terminal, "yazi", "--chooser-file", "{}"]
 c.fileselect.folder.command = yazi_command
 c.fileselect.multiple_files.command = yazi_command
 c.fileselect.single_file.command = yazi_command
