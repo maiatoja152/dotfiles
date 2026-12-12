@@ -79,6 +79,12 @@ c.content.user_stylesheets = [
     str(p.resolve()) for p in Path(stylesheets_dir).iterdir()
 ]
 
+c.fileselect.handler = "external"
+yazi_command = ["kitty", "yazi", "--chooser-file", "{}"]
+c.fileselect.folder.command = yazi_command
+c.fileselect.multiple_files.command = yazi_command
+c.fileselect.single_file.command = yazi_command
+
 config.unbind("M", mode="normal")
 config.unbind("m", mode="normal")
 config.bind("m", "mode-enter set_mark")
