@@ -370,8 +370,9 @@ binds {
     Mod+T hotkey-overlay-title="Open terminal" { spawn "kitty"; }
     Mod+X hotkey-overlay-title="Toggle dash" { spawn "dms" "ipc" "call" "dash" "toggle" "\\[tab\\]"; }
     Mod+D hotkey-overlay-title="Toggle launcher" { spawn "dms" "ipc" "call" "launcher" "toggle"; }
-    Super+Alt+L hotkey-overlay-title="Lock the screen" { spawn "dms" "ipc" "call" "lock" "lock"; }
-    Super+Alt+S hotkey-overlay-title="Suspend" { spawn "systemctl" "suspend"; }
+    Mod+Alt+L hotkey-overlay-title="Lock the screen" { spawn "dms" "ipc" "call" "lock" "lock"; }
+    Mod+Z hotkey-overlay-title="Toggle color picker" { spawn "dms" "ipc" "call" "color-picker" "toggle"; }
+    Mod+Alt+S hotkey-overlay-title="Suspend" { spawn "systemctl" "suspend"; }
 
     // Example volume keys mappings for PipeWire & WirePlumber.
     // The allow-when-locked=true property makes them work even when the session is locked.
