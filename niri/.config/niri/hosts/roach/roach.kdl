@@ -1,2 +1,13 @@
 include "../../base.kdl"
 include "./dms/outputs.kdl"
+
+binds {
+    Mod+Alt+N hotkey-overlay-title="Switch to night mode" {
+        spawn "sh" "-c" "dms brightness set ddc:i2c-6 0 --ddc &
+            dms brightness set ddc:i2c-7 0 --ddc";
+    }
+    Mod+Alt+D hotkey-overlay-title="Switch to day mode" {
+        spawn "sh" "-c" "dms brightness set ddc:i2c-6 100 --ddc &
+            dms brightness set ddc:i2c-7 100 --ddc";
+    }
+}
