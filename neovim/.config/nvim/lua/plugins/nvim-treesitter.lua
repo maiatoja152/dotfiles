@@ -18,6 +18,7 @@ return {
             "diff", -- For git diffs
             "bicep",
             "nix",
+            "rust",
 		})
 	end
 }

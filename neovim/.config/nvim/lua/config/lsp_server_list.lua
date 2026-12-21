@@ -10,4 +10,5 @@ return {
     "eslint",
     "bicep",
     "nil_ls", -- For nix
+    "rust_analyzer",
 }
