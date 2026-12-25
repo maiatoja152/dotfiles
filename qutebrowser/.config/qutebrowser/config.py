@@ -66,11 +66,11 @@ c.url.start_pages = default_page
 
 c.url.searchengines = { 
     "DEFAULT": "https://www.google.com/search?q={}",
-    "nix-package": "https://search.nixos.org/packages?query={}",
-    "nix-option": "https://search.nixos.org/options?query={}",
-    "wikipedia": "https://en.wikipedia.org/w/index.php?search={}",
-    "github": "https://github.com/search?q={}&type=repositories",
-    "youtube": "https://www.youtube.com/results?search_query={}",
+    "'nix-package": "https://search.nixos.org/packages?query={}",
+    "'nix-option": "https://search.nixos.org/options?query={}",
+    "'wikipedia": "https://en.wikipedia.org/w/index.php?search={}",
+    "'github": "https://github.com/search?q={}&type=repositories",
+    "'youtube": "https://www.youtube.com/results?search_query={}",
 }
 c.completion.open_categories = [
     "searchengines", "quickmarks", "bookmarks", "history",
